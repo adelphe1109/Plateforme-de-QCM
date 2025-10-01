@@ -1,0 +1,51 @@
+/* Style général */
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  background: linear-gradient(
+    135deg,
+    #0f3d2e,
+    #1b5e3c
+  ); /* dégradé vert sombre */
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #e0f2e9;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Titres */
+h1,
+h2 {
+  text-align: center;
+  margin: 0.5em 0;
+}
+
+/* Conteneur des boutons */
+.buttons {
+  margin-top: 2em;
+  display: flex;
+  gap: 2em;
+}
+
+/* Style des boutons */
+.button {
+  padding: 15px 30px;
+  font-size: 18px;
+  border: none;
+  border-radius: 10px;
+  background-color: #e0f2e9;
+  color: #0f3d2e;
+  cursor: pointer;
+  transition: transform 0.3s ease, background-color 0.3s ease, color 0.3s ease;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* Effet au survol */
+.button:hover {
+  transform: scale(1.05);
+  background-color: #14532d;
+  color: #e0f2e9;
+}

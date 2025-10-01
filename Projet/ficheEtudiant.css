@@ -1,0 +1,128 @@
+/* Fond général */
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #0f3d2e, #1b5e3c);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #e0f2e9;
+}
+
+/* Header et navigation */
+header {
+  background-color: #14532d;
+  padding: 15px 30px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+nav a {
+  color: #e0f2e9;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 16px;
+  padding: 10px 15px;
+  border-radius: 8px;
+  transition: background-color 0.3s ease;
+}
+
+nav a:hover {
+  background-color: #1e6e40;
+}
+
+/* Wrapper */
+.wrapper {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: #134e3a;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+/* Formulaire */
+.frm {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+/* Fieldset */
+fieldset.conteneur {
+  border: 2px solid #e0f2e9;
+  padding: 30px;
+  border-radius: 10px;
+}
+
+legend {
+  font-size: 20px;
+  font-weight: bold;
+  color: #e0f2e9;
+}
+
+/* Input-box */
+.input-box {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.input-box label {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.input-box input,
+.input-box select {
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background-color: #e0f2e9;
+  color: #0f3d2e;
+  font-size: 14px;
+}
+
+.input-box input[type="file"] {
+  padding: 6px;
+  background-color: #fff;
+}
+
+.input-box input:focus,
+.input-box select:focus {
+  outline: 2px solid #1e6e40;
+}
+
+/* Radio boutons */
+.sexes {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sexe {
+  margin-left: 10px;
+}
+
+/* Boutons */
+.buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.buttons input {
+  padding: 12px 25px;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: #0f3d2e;
+  background-color: #e0f2e9;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+.buttons input:hover {
+  background-color: #14532d;
+  color: #e0f2e9;
+  transform: scale(1.05);
+}
